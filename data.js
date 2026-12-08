@@ -2,8 +2,8 @@ const DATA = {
   "updated": "2026-12-08",
   "ma_window": 50,
   "latest": {
-    "ratio": 12.453,
-    "ma": 17.5534,
+    "ratio": 12.5527,
+    "ma": 17.5554,
     "state": "below"
   },
   "art": {
@@ -1279,8 +1279,8 @@ const DATA = {
     },
     {
       "date": "2026-12-08",
-      "ratio": 12.453,
-      "ma": 17.5534
+      "ratio": 12.5527,
+      "ma": 17.5554
     }
   ]
 };
